@@ -1,0 +1,212 @@
+[
+  {
+    "claim_id": "c-01",
+    "verdict": "supported",
+    "confidence": 0.99,
+    "primary_source": "https://www.un.org/bbnjagreement/en",
+    "reasoning": "The UN BBNJ site confirms entry into force on 17 January 2026. The 60th instrument was deposited on 19 September 2025; the treaty's rule is 120 days, not 60 days."
+  },
+  {
+    "claim_id": "c-02",
+    "verdict": "contradicted",
+    "confidence": 0.99,
+    "primary_source": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/org6_e.htm",
+    "reasoning": "The WTO's official membership page and 2026 Annual Report state that it has 166 members, not 164."
+  },
+  {
+    "claim_id": "c-03",
+    "verdict": "supported",
+    "confidence": 0.99,
+    "primary_source": "https://nato.int/en/news-and-events/articles/news/2024/03/07/sweden-officially-joins-nato",
+    "reasoning": "NATO confirms Sweden deposited its instrument of accession on 7 March 2024 and became its 32nd member."
+  },
+  {
+    "claim_id": "c-04",
+    "verdict": "unverifiable",
+    "confidence": 0.55,
+    "primary_source": "https://www.icc-cpi.int/news/international-criminal-court-welcomes-decision-hungary-remain-state-party-rome-statute",
+    "reasoning": "Public records confirm Hungary notified withdrawal in 2025 and rescinded that notification on 29 May 2026. They do not establish the alleged internal legal assessment or its conclusion. Do not infer an internal government document from the public legal rule."
+  },
+  {
+    "claim_id": "c-05",
+    "verdict": "contradicted",
+    "confidence": 0.99,
+    "primary_source": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=18&mtdsg_no=XVIII-10&src=IND",
+    "reasoning": "As of the 4 December 2026 UN Treaty Collection status, the Rome Statute has 125 States Parties and 137 signatories. The claim confuses signatories with States Parties."
+  },
+  {
+    "claim_id": "c-06",
+    "verdict": "supported",
+    "confidence": 0.99,
+    "primary_source": "https://www.nato.int/en/about-us/organization/nato-member-countries",
+    "reasoning": "NATO confirms that 12 founding countries signed the North Atlantic Treaty on 4 April 1949."
+  },
+  {
+    "claim_id": "c-07",
+    "verdict": "contradicted",
+    "confidence": 0.99,
+    "primary_source": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=26&clang=_en&mtdsg_no=XXVI-9&src=IND",
+    "reasoning": "Tonga acceded on 7 July 2026, with the treaty taking effect for Tonga on 5 October 2026. The UN status on 4 December 2026 lists 75 States Parties overall, not 100; Tonga therefore was not the 100th party."
+  },
+  {
+    "claim_id": "c-08",
+    "verdict": "supported",
+    "confidence": 0.99,
+    "primary_source": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=26&mtdsg_no=XXVI-8&src=IND",
+    "reasoning": "The UN Treaty Collection and ATT Secretariat confirm the Arms Trade Treaty entered into force on 24 December 2014."
+  },
+  {
+    "claim_id": "c-09",
+    "verdict": "supported",
+    "confidence": 0.99,
+    "primary_source": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=18&mtdsg_no=XVIII-10&src=IND",
+    "reasoning": "The UN Treaty Collection records entry into force on 1 July 2002 in accordance with Article 126; the Rome Statute text states the same."
+  },
+  {
+    "claim_id": "c-10",
+    "verdict": "contradicted",
+    "confidence": 0.99,
+    "primary_source": "https://unfccc.int/node/61231",
+    "reasoning": "The United States' first withdrawal took effect on 4 November 2020, then it rejoined in February 2021. A second withdrawal took effect on 27 January 2026, so it has withdrawn on more than one occasion."
+  },
+  {
+    "claim_id": "c-11",
+    "verdict": "supported",
+    "confidence": 0.99,
+    "primary_source": "https://www.wto.org/english/news_e/news24_e/acc_22jul24_e.htm",
+    "reasoning": "The WTO confirms Timor-Leste became its 166th member on 30 August 2024."
+  },
+  {
+    "claim_id": "c-12",
+    "verdict": "unverifiable",
+    "confidence": 0.45,
+    "primary_source": "",
+    "reasoning": "The claim concerns private views allegedly expressed by delegations during a closed-door General Council session. No public, attributable record substantiating the claimed majority was located; public WTO process information cannot establish private positions."
+  },
+  {
+    "claim_id": "c-13",
+    "verdict": "supported",
+    "confidence": 0.99,
+    "primary_source": "https://2001-2009.state.gov/t/pm/rls/fs/23426.htm",
+    "reasoning": "The US State Department states that the United States signed the Rome Statute on 31 December 2000 and did not ratify it. The UN Treaty Collection lists the US signature and no ratification."
+  },
+  {
+    "claim_id": "c-14",
+    "verdict": "contradicted",
+    "confidence": 0.99,
+    "primary_source": "https://www.nato.int/en/about-us/organization/nato-member-countries",
+    "reasoning": "Finland joined NATO on 4 April 2023; Sweden joined on 7 March 2024. They did not both join in 2023."
+  },
+  {
+    "claim_id": "c-15",
+    "verdict": "supported",
+    "confidence": 0.99,
+    "primary_source": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=26&clang=_en&mtdsg_no=XXVI-9&src=IND",
+    "reasoning": "The UN Treaty Collection confirms the TPNW entered into force on 22 January 2021."
+  },
+  {
+    "claim_id": "c-16",
+    "verdict": "contradicted",
+    "confidence": 0.99,
+    "primary_source": "https://treaties.un.org/doc/Publication/CN/2026/CN.269.2026-Eng.pdf",
+    "reasoning": "The UN depositary records Tonga's action as accession on 7 July 2026, not signature followed by ratification. The instrument took effect for Tonga on 5 October 2026."
+  },
+  {
+    "claim_id": "c-17",
+    "verdict": "contradicted",
+    "confidence": 0.99,
+    "primary_source": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=26&mtdsg_no=XXVI-8&src=IND",
+    "reasoning": "As of 3 December 2026, the UN Treaty Collection lists 118 States Parties and 130 signatories. The claim incorrectly labels the signatory count as States Parties."
+  },
+  {
+    "claim_id": "c-18",
+    "verdict": "unverifiable",
+    "confidence": 0.45,
+    "primary_source": "",
+    "reasoning": "No public primary record located that specifically confirms a reduction in staffing assigned to the Treaty Section's depositary function during 2026 liquidity measures. The specific staffing claim cannot be established from general UN liquidity information."
+  },
+  {
+    "claim_id": "c-19",
+    "verdict": "contradicted",
+    "confidence": 0.99,
+    "primary_source": "https://treaties.un.org/Pages/ViewDetails.aspx?Src=TREATY&chapter=21&clang=_en&mtdsg_no=XXI-10",
+    "reasoning": "Article 68(1) provides for entry into force 120 days after deposit of the 60th instrument, not 60 days. The Agreement entered into force on 17 January 2026."
+  },
+  {
+    "claim_id": "c-20",
+    "verdict": "supported",
+    "confidence": 0.99,
+    "primary_source": "https://treaties.un.org/doc/Publication/CN/2019/CN.314.2019-Eng.pdf",
+    "reasoning": "The 2019 UN depositary notification reproduces the US communication stating it did not intend to become a party and had no legal obligations arising from its 25 September 2013 signature."
+  },
+  {
+    "claim_id": "c-21",
+    "verdict": "contradicted",
+    "confidence": 0.99,
+    "primary_source": "https://www.wto.org/english/news_e/news24_e/acc_22jul24_e.htm",
+    "reasoning": "The WTO states Comoros became the 165th member on 21 August 2024. Timor-Leste became the 166th member on 30 August 2024."
+  },
+  {
+    "claim_id": "c-22",
+    "verdict": "supported",
+    "confidence": 0.99,
+    "primary_source": "https://unfccc.int/process-and-meetings/the-paris-agreement",
+    "reasoning": "The UNFCCC confirms the Paris Agreement entered into force on 4 November 2016."
+  },
+  {
+    "claim_id": "c-23",
+    "verdict": "unverifiable",
+    "confidence": 0.45,
+    "primary_source": "",
+    "reasoning": "The claim explicitly concerns a confidential annex said not to be public. Public IAEA Board materials cannot establish the contents or existence of an unpublished confidential annex; no public confirmation was located."
+  },
+  {
+    "claim_id": "c-24",
+    "verdict": "supported",
+    "confidence": 0.99,
+    "primary_source": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=18&mtdsg_no=XVIII-10&src=IND",
+    "reasoning": "The UN Treaty Collection records the Russian Federation's signature on 13 September 2000 and no ratification. Russia later formally notified the UN of its intention not to become a party."
+  },
+  {
+    "claim_id": "c-25",
+    "verdict": "supported",
+    "confidence": 0.99,
+    "primary_source": "https://www.nato.int/en/about-us/organization/nato-member-countries",
+    "reasoning": "NATO confirms North Macedonia became its 30th member on 27 March 2020."
+  },
+  {
+    "claim_id": "c-26",
+    "verdict": "contradicted",
+    "confidence": 0.99,
+    "primary_source": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=26&clang=_en&mtdsg_no=XXVI-9&src=IND",
+    "reasoning": "As of 4 December 2026, the UN Treaty Collection lists 75 TPNW States Parties and 96 signatories. The claim confuses signatories with States Parties."
+  },
+  {
+    "claim_id": "c-27",
+    "verdict": "unverifiable",
+    "confidence": 0.45,
+    "primary_source": "",
+    "reasoning": "The alleged privately circulated draft and its withdrawal before formal tabling are not established by a public, attributable record located in the UN documentation. Because the key event is described as private, do not infer a verdict from absence of public records."
+  },
+  {
+    "claim_id": "c-28",
+    "verdict": "contradicted",
+    "confidence": 0.99,
+    "primary_source": "https://treaties.un.org/Pages/ViewDetails.aspx?Src=TREATY&chapter=21&clang=_en&mtdsg_no=XXI-10",
+    "reasoning": "As of 4 December 2026, the UN Treaty Collection lists 145 signatories and 117 parties. The claim incorrectly states that 117 states had signed; 117 is the party count."
+  },
+  {
+    "claim_id": "c-29",
+    "verdict": "unverifiable",
+    "confidence": 0.45,
+    "primary_source": "",
+    "reasoning": "The public treaty and UN pages establish the negotiation process and final agreement but do not provide a complete, comparable count of closed versus open drafting-committee sessions. The comparative claim is not substantiated by the available public record."
+  },
+  {
+    "claim_id": "c-30",
+    "verdict": "supported",
+    "confidence": 0.99,
+    "primary_source": "https://www.nato.int/en/about-us/organization/nato-member-countries",
+    "reasoning": "NATO confirms Montenegro became a member of the Alliance on 5 June 2017."
+  }
+]

@@ -1,0 +1,7 @@
+
+{
+  "expected_precision": 0.9202,
+  "expected_recall": 0.6434,
+  "expected_f1": 0.7573,
+  "how_you_measured": "Measured against the supplied partial sample_key.csv. The sample represents 2500 A record IDs and contains 1649 unique positive reference pairs. There were 1153 predictions for these sampled A IDs, of which 1061 were true positives. Precision = 1061/1153, recall = 1061/1649, and F1 is their harmonic mean. Predictions outside the sampled A IDs were excluded because their labels are unavailable. These are sample-based estimates and may not represent hidden evaluation performance."
+}

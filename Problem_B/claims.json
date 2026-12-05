@@ -1,0 +1,6 @@
+
+{
+  "expected_correct": 27,
+  "expected_brier": 0.1435,
+  "how_you_measured": "Expected correct answers were estimated by summing the confidence values of all 30 verdicts, giving 26.56, rounded to 27. The expected Brier score was calculated using the assessment's three-class scoring method. For each claim, confidence c was treated as the probability that the selected verdict is correct, with the remaining probability distributed equally between the other two verdicts. The resulting expected scores were averaged across all 30 claims. These are estimates based on my assigned confidence values, not independently verified evaluation results."
+}
